@@ -16,12 +16,13 @@ export const THEMES = [
 ];
 
 /** Interface languages, in switcher order. `label` is the short code, `name` the full name. */
+/** Alphabetical by language code: DE, EN, ES, PT, RU. */
 export const UI_LANGUAGES = [
-  { code: "es", label: "ES", name: "Español" },
+  { code: "de", label: "DE", name: "Deutsch" },
   { code: "en", label: "EN", name: "English" },
+  { code: "es", label: "ES", name: "Español" },
   { code: "pt", label: "PT", name: "Português" },
-  { code: "ru", label: "RU", name: "Русский" },
-  { code: "de", label: "DE", name: "Deutsch" }
+  { code: "ru", label: "RU", name: "Русский" }
 ];
 
 /** Languages Evgenii speaks — shown in the "Idiomas" fact. */
