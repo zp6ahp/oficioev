@@ -221,7 +221,7 @@ export default {
   "why.5.t": "Built by hand",
   "why.5.d":
     "Custom design, under 300 KB, no plugins or heavy templates. Fast even on mobile data.",
-  "why.6.t": "I talk to you",
+  "why.6.t": "No middlemen",
   "why.6.d":
     "Direct WhatsApp, three rounds of changes and 30 days of warranty for technical errors.",
   "why.compare.t": "Oficio EV vs. the usual options.",

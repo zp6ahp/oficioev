@@ -223,7 +223,7 @@ export default {
   "why.5.t": "Feito à mão",
   "why.5.d":
     "Design próprio, menos de 300 KB, sem plugins nem templates pesados. Rápido até com dados móveis.",
-  "why.6.t": "Falo com você",
+  "why.6.t": "Sem intermediários",
   "why.6.d": "WhatsApp direto, três rodadas de ajustes e 30 dias de garantia para erros técnicos.",
   "why.compare.t": "Oficio EV frente ao habitual.",
   "why.table.aria": "Comparação da Oficio EV com templates e agências",
