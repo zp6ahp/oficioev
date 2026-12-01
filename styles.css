@@ -1322,6 +1322,7 @@ a {
 
 .channel {
   display: grid;
+  text-decoration: none;
   grid-template-columns: 40px minmax(0, 1fr) auto;
   align-items: center;
   gap: var(--space-4);
