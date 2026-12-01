@@ -201,7 +201,7 @@ export default {
     "Corrijo sem custo os erros técnicos do site durante 30 dias após a publicação. Não garanto posições no Google, número de visitas ou vendas. O cliente é responsável pela veracidade e pelos direitos do conteúdo que envia.",
   "terms.s8.t": "8. Cancelamento, dados e lei",
   "terms.s8.b":
-    "Se o cliente cancelar com o trabalho iniciado, o sinal não é devolvido; se eu cancelar, devolvo a parte não trabalhada. Mensagens e dados de contato são usados apenas para responder. Não são vendidos nem compartilhados com terceiros para marketing; são tratados apenas pelos serviços necessários para a comunicação (WhatsApp, e-mail ou hospedagem) e por autoridades quando a lei exigir. O site guarda preferências de tema e idioma no navegador. Aplica-se a lei do Paraguai.",
+    "Se o cliente cancelar com o trabalho iniciado, o sinal não é devolvido; se eu cancelar, devolvo a parte não trabalhada. Mensagens e dados de contato são usados apenas para responder. Não são vendidos nem compartilhados com terceiros para marketing; são tratados apenas pelos serviços necessários para a comunicação (WhatsApp, e-mail ou hospedagem) e por autoridades quando a lei exigir. O site guarda preferências de tema e idioma no navegador. Para saber quantas pessoas visitam o site, usamos estatísticas agregadas, sem cookies nem dados pessoais: não se identifica cada visitante nem se compartilha com terceiros. Aplica-se a lei do Paraguai.",
   "faq.q10": "Onde o site fica hospedado e quem paga a hospedagem?",
   "faq.a10":
     "Em uma hospedagem estática gratuita, com HTTPS incluído e sem mensalidade. Você não precisa criar contas: eu publico o site e mantenho ele online. O domínio próprio, se quiser, fica no seu nome e é renovado por você.",

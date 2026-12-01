@@ -199,7 +199,7 @@ export default {
     "I fix technical errors in the site free of charge for 30 days after publishing. I do not guarantee Google positions, visitor numbers or sales. The client is responsible for the accuracy and rights of the content they provide.",
   "terms.s8.t": "8. Cancellation, data and law",
   "terms.s8.b":
-    "If the client cancels after work has started, the deposit is not refunded; if I cancel, I refund the part not worked. Messages and contact details are used only to reply. They are not sold or shared with third parties for marketing; they are handled only by the services needed to communicate (WhatsApp, email or hosting) and by authorities when required by law. The site stores theme and language preferences in the browser. Paraguayan law applies.",
+    "If the client cancels after work has started, the deposit is not refunded; if I cancel, I refund the part not worked. Messages and contact details are used only to reply. They are not sold or shared with third parties for marketing; they are handled only by the services needed to communicate (WhatsApp, email or hosting) and by authorities when required by law. The site stores theme and language preferences in the browser. To know how many people visit the site, aggregate statistics are used, without cookies or personal data: individual visitors are not identified and nothing is shared with third parties. Paraguayan law applies.",
   "faq.q10": "Where is the site hosted and who pays for hosting?",
   "faq.a10":
     "On free static hosting, with HTTPS included and no monthly fee. You don't need to create any accounts: I publish the site and keep it online. The custom domain, if you want one, is registered in your name and renewed by you.",
