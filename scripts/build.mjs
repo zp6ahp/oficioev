@@ -11,6 +11,10 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
 
+const googleVerificationFiles = fs
+  .readdirSync(root)
+  .filter((name) => /^google[0-9a-f]+\.html$/i.test(name));
+
 const files = [
   "index.html",
   "404.html",
@@ -20,7 +24,9 @@ const files = [
   "favicon.svg",
   "robots.txt",
   "sitemap.xml",
-  "_headers"
+  "_headers",
+  "_redirects",
+  ...googleVerificationFiles
 ];
 const dirs = ["assets", "js"];
 
