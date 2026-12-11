@@ -83,14 +83,14 @@ npm test
 
 ## Stack
 
-| Layer | Choice |
-|---|---|
-| Markup | semantic HTML |
-| Styling | one CSS file, variables, `data-theme` / `data-mode` |
-| Behaviour | native ES modules |
-| i18n | five JS dictionaries + `data-i18n` attributes |
-| Tooling | Node 22, ESLint, Prettier |
-| Hosting | Cloudflare Pages or GitHub Pages |
+| Layer     | Choice                                              |
+| --------- | --------------------------------------------------- |
+| Markup    | semantic HTML                                       |
+| Styling   | one CSS file, variables, `data-theme` / `data-mode` |
+| Behaviour | native ES modules                                   |
+| i18n      | five JS dictionaries + `data-i18n` attributes       |
+| Tooling   | Node 22, ESLint, Prettier                           |
+| Hosting   | Cloudflare Pages or GitHub Pages                    |
 
 No bundler, no framework, no server runtime, no database.
 
@@ -156,6 +156,13 @@ npm run build
 ---
 
 ## Deploy
+
+### Cloudflare Workers static assets
+
+```bash
+npm run build
+npx wrangler deploy ./dist --name oficioev --compatibility-date 2026-12-08
+```
 
 ### Cloudflare Pages
 
