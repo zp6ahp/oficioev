@@ -90,7 +90,7 @@ npm test
 | Behaviour | native ES modules                                   |
 | i18n      | five JS dictionaries + `data-i18n` attributes       |
 | Tooling   | Node 22, ESLint, Prettier                           |
-| Hosting   | Cloudflare Pages or GitHub Pages                    |
+| Hosting   | Cloudflare Workers assets, Pages or GitHub Pages    |
 
 No bundler, no framework, no server runtime, no database.
 
