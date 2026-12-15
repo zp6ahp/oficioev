@@ -88,7 +88,8 @@ export default {
   "works.tag": "Exemplo",
   "works.1.t": "Andrey Shabalin · SJ-DTR",
   "works.1.m": "Terapia de dor crônica · Obligado, Itapúa · 5 idiomas",
-  "works.1.d": "Site com reserva online, lembretes por Telegram e painel privado para o terapeuta.",
+  "works.1.d":
+    "Reserva online. O cliente deixa a solicitação, o terapeuta confirma e envia uma mensagem pronta pelo WhatsApp. Todas as reservas no painel privado.",
   "works.2.t": "Página com agendamento",
   "works.2.m": "Salão ou consultório · ES",
   "works.2.d": "O cliente escolhe o horário, recebe confirmação e lembrete.",

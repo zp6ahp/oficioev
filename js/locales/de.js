@@ -93,7 +93,7 @@ export default {
   "works.1.t": "Andrey Shabalin · SJ-DTR",
   "works.1.m": "Therapie bei chronischen Schmerzen · Obligado, Itapúa · 5 Sprachen",
   "works.1.d":
-    "Website mit Online-Terminbuchung, Telegram-Erinnerungen und privatem Panel für den Therapeuten.",
+    "Online-Terminbuchung. Der Kunde hinterlässt eine Anfrage, der Therapeut bestätigt sie und sendet eine fertige Nachricht per WhatsApp. Alle Termine im privaten Panel.",
   "works.2.t": "Seite mit Terminen",
   "works.2.m": "Salon oder Praxis · ES",
   "works.2.d": "Kunden wählen eine Zeit, bekommen eine Bestätigung und eine Erinnerung.",

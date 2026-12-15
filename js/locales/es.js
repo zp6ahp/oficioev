@@ -90,7 +90,7 @@ export default {
   "works.1.t": "Andrey Shabalin · SJ-DTR",
   "works.1.m": "Terapia del dolor crónico · Obligado, Itapúa · 5 idiomas",
   "works.1.d":
-    "Sitio con reserva online, recordatorios por Telegram y panel privado para el maestro.",
+    "Reserva online. El cliente deja su solicitud, el maestro la confirma y le envía un mensaje listo por WhatsApp. Todas las reservas, en su panel privado.",
   "works.2.t": "Página con turnos",
   "works.2.m": "Peluquería o consultorio · ES",
   "works.2.d": "El cliente elige horario, recibe confirmación y un recordatorio.",

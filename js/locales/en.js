@@ -89,7 +89,7 @@ export default {
   "works.1.t": "Andrey Shabalin · SJ-DTR",
   "works.1.m": "Chronic pain therapy · Obligado, Itapúa · 5 languages",
   "works.1.d":
-    "Site with online booking, Telegram reminders and a private panel for the practitioner.",
+    "Online booking. The client leaves a request, the practitioner confirms it and sends a ready message on WhatsApp. All bookings in a private panel.",
   "works.2.t": "Booking page",
   "works.2.m": "Salon or clinic · ES",
   "works.2.d": "Clients pick a time and get a confirmation plus a reminder.",
