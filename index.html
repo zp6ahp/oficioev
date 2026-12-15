@@ -590,33 +590,40 @@
       <section class="section" id="trabajos" aria-labelledby="t-trabajos">
         <div class="wrap">
           <p class="label"><span>02</span> <span data-i18n="works.label">Trabajos</span></p>
-          <h2 id="t-trabajos" data-i18n="works.h2">Ejemplos.</h2>
+          <h2 id="t-trabajos" data-i18n="works.h2">Trabajos.</h2>
           <p class="lede" data-i18n="works.lede">
-            Así se ven los sitios que hago: simple, claro y con el contenido de cada negocio.
+            Un sitio real de cliente y dos formatos de ejemplo para que veas cómo trabajo.
           </p>
 
           <ul class="works">
-            <li>
-              <a class="work-card" href="https://wa.me/595995690990" target="_blank" rel="noopener">
+            <li class="work-item work-item--client">
+              <a
+                class="work-card work-card--client"
+                href="https://sj-dtr.com/"
+                target="_blank"
+                rel="noopener"
+              >
                 <div class="work-media">
-                  <svg class="work-thumb" viewBox="0 0 240 150" aria-hidden="true">
-                    <rect class="wt-bg" x="0.5" y="0.5" width="239" height="149" rx="12" />
-                    <rect class="wt-bar" x="16" y="14" width="150" height="10" rx="5" />
-                    <rect class="wt-line" x="16" y="44" width="128" height="8" rx="4" />
-                    <rect class="wt-line" x="16" y="60" width="100" height="8" rx="4" />
-                    <rect class="wt-line" x="16" y="76" width="146" height="8" rx="4" />
-                    <rect class="wt-btn" x="16" y="102" width="66" height="24" rx="6" />
-                    <rect class="wt-img" x="172" y="42" width="52" height="82" rx="8" />
-                  </svg>
-                  <span class="work-tag" data-i18n="works.tag">Ejemplo</span>
+                  <img
+                    class="work-shot"
+                    src="assets/works-sj-dtr.png"
+                    alt="Andrey Shabalin · SJ-DTR"
+                    width="1200"
+                    height="750"
+                    loading="lazy"
+                  />
+                  <span class="work-tag work-tag--client" data-i18n="works.tagClient">Cliente</span>
                 </div>
-                <h3 data-i18n="works.1.t">Página de presentación</h3>
-                <p class="work-meta" data-i18n="works.1.m">Comercio o servicio · ES/PT</p>
+                <h3 data-i18n="works.1.t">Andrey Shabalin · SJ-DTR</h3>
+                <p class="work-meta" data-i18n="works.1.m">
+                  Terapia del dolor crónico · Obligado, Itapúa · 5 idiomas
+                </p>
                 <p class="work-desc" data-i18n="works.1.d">
-                  Quién sos, qué ofrecés, precios y un botón directo a WhatsApp.
+                  Sitio con reserva online, recordatorios por Telegram y panel privado para el
+                  maestro.
                 </p>
                 <span class="work-cta">
-                  <span data-i18n="works.cta">Quiero uno así</span>
+                  <span data-i18n="works.view">Ver sitio</span>
                   <svg class="icon" viewBox="0 0 20 20" aria-hidden="true">
                     <path
                       d="M4 10h11M11 5l5 5-5 5"
@@ -628,6 +635,16 @@
                     />
                   </svg>
                 </span>
+              </a>
+              <a
+                class="work-contact"
+                href="https://wa.me/595995690990"
+                target="_blank"
+                rel="noopener"
+                data-work-wa
+                data-work-title="Andrey Shabalin · SJ-DTR"
+              >
+                <span data-i18n="works.cta">Quiero uno así</span>
               </a>
             </li>
             <li>
@@ -699,6 +716,9 @@
               </a>
             </li>
           </ul>
+          <p class="works-note" data-i18n="works.note">
+            El primer sitio es de un cliente real; los otros dos son formatos de ejemplo.
+          </p>
         </div>
       </section>
 

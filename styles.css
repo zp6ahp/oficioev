@@ -1092,6 +1092,51 @@ a {
   height: auto;
 }
 
+.work-shot {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  height: auto;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.work-item--client {
+  flex-direction: column;
+}
+
+.work-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  margin-top: 10px;
+  padding: 0.42rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  color: var(--accent-text);
+  font-size: var(--step--1);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.work-contact:hover,
+.work-contact:focus-visible {
+  border-color: var(--accent);
+}
+
+.work-tag--client {
+  color: var(--accent-text);
+  border-color: var(--accent);
+}
+
+.works-note {
+  margin-top: var(--space-5);
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+
 .wt-bg {
   fill: var(--surface);
   stroke: var(--line);
