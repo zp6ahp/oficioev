@@ -2368,3 +2368,32 @@ a {
     break-inside: avoid;
   }
 }
+
+.work-item--cta {
+  display: flex;
+}
+
+.work-card--cta {
+  justify-content: center;
+  padding: 1.2rem;
+  border: 1px dashed var(--line-strong);
+  border-radius: 14px;
+  min-height: 100%;
+}
+
+.work-card--cta:hover,
+.work-card--cta:focus-visible {
+  border-color: var(--accent);
+}
+
+.work-cta-mark {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 0.5rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  color: var(--accent-text);
+  font-size: 1.25rem;
+}

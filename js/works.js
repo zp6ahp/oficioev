@@ -7,7 +7,7 @@
  */
 
 export function initWorkLinks({ t }) {
-  const cards = Array.from(document.querySelectorAll(".work-card:not(.work-card--client)"));
+  const cards = Array.from(document.querySelectorAll(".work-card:not([data-keep-href])"));
   const contacts = Array.from(document.querySelectorAll("[data-work-wa]"));
   if (!cards.length && !contacts.length) return;
 
