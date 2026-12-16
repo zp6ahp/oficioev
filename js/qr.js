@@ -3,6 +3,8 @@
  * to a phone. The QR library is loaded only when a QR button is pressed.
  */
 
+import { t } from "./i18n.js";
+
 let qrLibrary;
 
 function getQrLibrary() {
@@ -34,6 +36,7 @@ export function initQr() {
     if (localNote) {
       const local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
       localNote.hidden = !local;
+      localNote.textContent = local ? t("qr.local") : "";
     }
 
     if (typeof dialog.showModal === "function") dialog.showModal();

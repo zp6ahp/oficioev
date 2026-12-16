@@ -71,7 +71,7 @@ for (const id of THEME_IDS) {
 }
 
 /* 5. No dead keys (meta.* and ui.* are applied by code, not by markup). */
-const appliedByCode = /^(meta\.|ui\.)|^works\.waPrefix$/;
+const appliedByCode = /^(meta\.|ui\.)|^works\.waPrefix$|^qr\.local$/;
 for (const key of base) {
   if (!used.has(key) && !appliedByCode.test(key) && key !== "contact.copied") {
     fail(`unused dictionary key "${key}"`);
