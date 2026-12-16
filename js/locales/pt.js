@@ -266,7 +266,6 @@ export default {
   "qr.kicker": "Abrir no celular",
   "qr.title": "Escaneie este código.",
   "qr.hint": "Aponte a câmera do celular para o código.",
-  "qr.local": "Você está no local: o QR só funciona na versão pública.",
   "qr.wa": "Mostrar QR do WhatsApp",
   "qr.tg": "Mostrar QR do Telegram",
   "qr.ig": "Mostrar QR do Instagram"

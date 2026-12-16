@@ -263,7 +263,6 @@ export default {
   "qr.kicker": "Открыть на телефоне",
   "qr.title": "Отсканируйте этот код.",
   "qr.hint": "Наведите камеру телефона на код.",
-  "qr.local": "Вы локально: QR сработает только на публичной версии.",
   "qr.wa": "Показать QR WhatsApp",
   "qr.tg": "Показать QR Telegram",
   "qr.ig": "Показать QR Instagram"

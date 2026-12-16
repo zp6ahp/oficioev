@@ -3,8 +3,6 @@
  * to a phone. The QR library is loaded only when a QR button is pressed.
  */
 
-import { t } from "./i18n.js";
-
 let qrLibrary;
 
 function getQrLibrary() {
@@ -19,7 +17,6 @@ export function initQr() {
 
   const box = dialog.querySelector("[data-qr-code]");
   const urlLine = dialog.querySelector("[data-qr-url]");
-  const localNote = dialog.querySelector("[data-qr-local]");
   const closeButton = dialog.querySelector("[data-qr-close]");
   if (!box || !urlLine || !closeButton) return;
 
@@ -28,16 +25,18 @@ export function initQr() {
     else dialog.removeAttribute("open");
   }
 
+  function pageUrl(trigger) {
+    const explicit = trigger.getAttribute("data-qr-url");
+    if (explicit) return explicit;
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical && canonical.href) return canonical.href;
+    return "https://oficioev.com" + location.pathname;
+  }
+
   async function open(trigger) {
-    const url = trigger.getAttribute("data-qr-url") || location.origin + location.pathname;
+    const url = pageUrl(trigger);
 
     urlLine.textContent = url;
-
-    if (localNote) {
-      const local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
-      localNote.hidden = !local;
-      localNote.textContent = local ? t("qr.local") : "";
-    }
 
     if (typeof dialog.showModal === "function") dialog.showModal();
     else dialog.setAttribute("open", "");

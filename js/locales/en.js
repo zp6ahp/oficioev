@@ -264,7 +264,6 @@ export default {
   "qr.kicker": "Open on your phone",
   "qr.title": "Scan this code.",
   "qr.hint": "Point your phone camera at the code.",
-  "qr.local": "You are on localhost: the QR only works from the public version.",
   "qr.wa": "Show WhatsApp QR",
   "qr.tg": "Show Telegram QR",
   "qr.ig": "Show Instagram QR"

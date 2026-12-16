@@ -271,7 +271,6 @@ export default {
   "qr.kicker": "Auf dem Handy öffnen",
   "qr.title": "Diesen Code scannen.",
   "qr.hint": "Richten Sie die Handykamera auf den Code.",
-  "qr.local": "Sie sind lokal: Der QR-Code funktioniert nur in der öffentlichen Version.",
   "qr.wa": "WhatsApp-QR anzeigen",
   "qr.tg": "Telegram-QR anzeigen",
   "qr.ig": "Instagram-QR anzeigen"
